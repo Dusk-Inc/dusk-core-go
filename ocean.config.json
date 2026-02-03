@@ -5,6 +5,7 @@
     "tasks": {
         "build": "go build ./...",
         "test": "go test ./...",
-        "install": "go get github.com/dusk-inc/dusk-ocean/repos/libs/dusk-core-go"
+        "install": "go get github.com/dusk-inc/dusk-ocean/repos/libs/dusk-core-go",
+        "uninstall": "go get github.com/dusk-inc/dusk-ocean/repos/libs/dusk-core-go@none"
     }
 }
